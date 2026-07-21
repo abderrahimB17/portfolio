@@ -1,0 +1,55 @@
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-content">
+
+            <h1 class="footer-title">
+            {{ contactTitle }}
+             <span>{{ contactHighlight }}</span>
+              {{ contactTitleEnd }}
+            </h1>
+
+            <p class="footer-description">
+                  {{ description }}
+               </p>
+
+            <a [href]="'mailto:' + email" class="contact-btn">
+
+                Let's Get In Touch
+
+                <span>↗</span>
+
+            </a>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+
+               © {{ currentYear }} {{ developerName }}. All Rights Reserved.
+
+            </p>
+
+            <div class="social-links">
+
+                <a [href]="cv" target="_blank">
+             CV
+            </a>
+
+          <a [href]="github" target="_blank">
+          <fa-icon [icon]="faGithub"></fa-icon>
+           </a>
+
+           <a [href]="linkedin" target="_blank">
+            <fa-icon [icon]="faLinkedin"></fa-icon>
+         </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>

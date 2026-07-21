@@ -1,0 +1,211 @@
+<div class="particle"></div>
+<div class="particle"></div>
+<div class="particle"></div>
+
+<div class="book">
+
+  <div class="book-shadow"></div>
+
+  @for (page of pages; track $index; let i = $index) {
+
+  <div
+    class="page"
+    #pageElement
+    (click)="flipPage(i)"
+    [style.zIndex]="page.zIndex"
+    [style.transform]="page.transform">
+
+    <!-- FRONT -->
+    <div class="front">
+
+      @switch (i) {
+
+      @case (0) {
+
+      <div class="content">
+
+        <div class="glass"></div>
+
+        <div class="profile">
+          A
+        </div>
+
+        <div class="title">
+          Abderrahim
+        </div>
+
+        <div class="role">
+           Developer full stack
+        </div>
+
+        <div class="desc">
+          Passionate computer science student
+         building modern web applications
+         with clean design and innovative
+         software development solutions.
+        </div>
+
+      </div>
+
+      }
+
+      @case (1) {
+
+      <div class="content">
+
+        <h2>Skills</h2>
+
+        <div class="skills">
+
+          <div class="skill">HTML5</div>
+          <div class="skill">CSS3</div>
+          <div class="skill">JavaScript</div>
+          <div class="skill">spring boot</div>
+          <div class="skill">Angular</div>
+          <div class="skill">Python</div>
+          <div class="skill">Git</div>
+          <div class="skill">SQL</div>
+
+        </div>
+
+      </div>
+
+      }
+
+      @case (2) {
+
+      <div class="content"  >
+
+        <h2>Projects</h2>
+
+        <div class="projects" id="projet1">
+
+          <div class="card">
+            Projet1
+          </div>
+
+          <div class="card" id="projet2">
+            projet2
+          </div>
+
+          <div class="card" id="projet3" >
+            projet3
+          </div>
+
+        </div>
+
+      </div>
+
+      }
+
+      @case (3) {
+
+      <div class="content">
+
+        <h2>Contact</h2>
+
+        <p class="desc">
+          Available for freelance work,
+          creative collaborations.
+        </p>
+
+        <button class="btn">
+          Hire Me
+        </button>
+
+      </div>
+
+      }
+
+      }
+
+    </div>
+
+    <!-- BACK -->
+
+    <div class="back" [class.final]="i === 3">
+
+      @switch (i) {
+
+      @case (0) {
+
+      <div class="content">
+
+        <h2>About Me</h2>
+
+        <p class="desc" style="color:#334155">
+
+          I am flexible and available to
+          communicate across different time zones,and
+           Technology enthusiast with
+           a strong passion for software development.
+
+        </p>
+
+      </div>
+
+      }
+
+      @case (1) {
+
+      <div class="content">
+
+        <h2>Experience</h2>
+
+        <p class="desc" style="color:#334155">
+
+          Developed academic projects
+          using Java, Spring Boot,
+          Angular and SQL through
+          practical learning experiences.
+        </p>
+
+      </div>
+
+      }
+
+      @case (2) {
+
+      <div class="content">
+
+        <h2>Achievements</h2>
+
+        <p class="desc" style="color:#334155">
+
+          Successfully completed
+          university projects while
+          improving programming
+          and software development skills.
+
+        </p>
+
+      </div>
+
+      }
+
+      @case (3) {
+
+      <div class="content">
+
+        <h2>Thank You</h2>
+
+        <p class="desc">
+
+          Thanks for viewing this
+          flip-book portfolio.
+
+        </p>
+
+      </div>
+
+      }
+
+      }
+
+    </div>
+
+  </div>
+
+  }
+
+</div>

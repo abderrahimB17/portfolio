@@ -1,0 +1,298 @@
+/* ========================= */
+/* FOOTER */
+/* ========================= */
+
+:host{
+    display:block;
+    width:100%;
+    background:#05071b;
+    color:#ffffff;
+}
+
+.footer{
+
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:80px 8%;
+
+}
+
+.footer-container{
+
+    width:100%;
+    max-width:1400px;
+
+}
+
+/* ========================= */
+/* CONTENT */
+/* ========================= */
+
+.footer-content{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+}
+
+/* ========================= */
+/* TITLE */
+/* ========================= */
+
+.footer-title{
+
+    max-width:900px;
+
+    font-size:4.8rem;
+    font-weight:700;
+
+    line-height:1.15;
+
+    margin-bottom:35px;
+
+}
+
+.footer-title span{
+
+    background:linear-gradient(90deg,#8b5cf6,#d8b4fe);
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    background-clip:text;
+
+}
+
+/* ========================= */
+/* DESCRIPTION */
+/* ========================= */
+
+.footer-description{
+
+    max-width:900px;
+
+    color:#a1a1aa;
+
+    font-size:1.35rem;
+
+    line-height:1.8;
+
+    margin-bottom:70px;
+
+}
+
+/* ========================= */
+/* BUTTON */
+/* ========================= */
+
+.contact-btn{
+
+    display:inline-flex;
+    align-items:center;
+    gap:15px;
+
+    padding:20px 45px;
+
+    border:2px solid #7c3aed;
+
+    border-radius:18px;
+
+    color:#ffffff;
+
+    text-decoration:none;
+
+    font-size:1.2rem;
+    font-weight:600;
+
+    transition:.4s;
+
+}
+
+.contact-btn span{
+
+    font-size:1.4rem;
+
+    transition:.4s;
+
+}
+
+.contact-btn:hover{
+
+    background:#7c3aed;
+
+    transform:translateY(-5px);
+
+    box-shadow:
+        0 15px 35px rgba(124,58,237,.35);
+
+}
+
+.contact-btn:hover span{
+
+    transform:translateX(6px);
+
+}
+
+/* ========================= */
+/* BOTTOM */
+/* ========================= */
+
+.footer-bottom{
+
+    margin-top:140px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    gap:30px;
+
+}
+
+.footer-bottom p{
+
+    color:#d4d4d8;
+
+    font-size:1.2rem;
+
+}
+
+/* ========================= */
+/* SOCIAL */
+/* ========================= */
+
+.social-links{
+
+    display:flex;
+    gap:18px;
+
+}
+
+.social-links a{
+
+    width:60px;
+    height:60px;
+
+    border-radius:15px;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+
+    font-size:1.6rem;
+
+    text-decoration:none;
+
+    transition:.35s;
+
+}
+
+.social-links a:hover{
+
+    background:#7c3aed;
+
+    border-color:#7c3aed;
+
+    transform:translateY(-6px);
+
+}
+
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media(max-width:992px){
+
+    .footer-title{
+
+        font-size:3.5rem;
+
+    }
+
+    .footer-description{
+
+        font-size:1.1rem;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .footer{
+
+        padding:60px 25px;
+
+    }
+
+    .footer-title{
+
+        font-size:2.6rem;
+
+    }
+
+    .footer-description{
+
+        font-size:1rem;
+
+        margin-bottom:50px;
+
+    }
+
+    .contact-btn{
+
+        padding:16px 30px;
+
+        font-size:1rem;
+
+    }
+
+    .footer-bottom{
+
+        margin-top:80px;
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .footer-title{
+
+        font-size:2rem;
+
+    }
+
+    .footer-description{
+
+        font-size:.95rem;
+
+    }
+
+    .social-links a{
+
+        width:50px;
+        height:50px;
+
+        font-size:1.3rem;
+
+    }
+
+}
