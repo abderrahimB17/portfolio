@@ -86,6 +86,11 @@
     transition:transform 1s ease;
 }
 
+.page:focus-visible{
+    outline:2px solid #38bdf8;
+    outline-offset:4px;
+}
+
 /* DRAGGING */
 
 .page.dragging{
@@ -156,6 +161,10 @@
     align-items:center;
     text-align:center;
     position:relative;
+}
+
+.content .btn{
+    margin-top:24px;
 }
 
 /* GLASS EFFECT */
@@ -308,6 +317,7 @@ h2{
     transition:.4s;
     box-shadow:
         0 10px 20px rgba(0,0,0,.08);
+    cursor:pointer;
 }
 
 .card:hover{
@@ -464,4 +474,39 @@ h2{
 
     }
 
+}
+.contact-info{
+    margin-top:20px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    width:100%;
+    animation:slideDown .4s ease;
+}
+
+@keyframes slideDown{
+    from{
+        opacity:0;
+        transform:translateY(-10px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.contact-item{
+    padding:12px 20px;
+    border-radius:12px;
+    background:rgba(255,255,255,.06);
+    color:white;
+    text-decoration:none;
+    font-size:14px;
+    transition:.3s;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.contact-item:hover{
+    background:rgba(56,189,248,.15);
+    transform:translateX(4px);
 }

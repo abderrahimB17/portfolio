@@ -18,7 +18,7 @@
     justify-content:center;
     align-items:center;
 
-    padding:80px 8%;
+    padding:30px 8%;
 
 }
 
@@ -148,7 +148,7 @@
 
 .footer-bottom{
 
-    margin-top:140px;
+    margin-top:150px;
 
     display:flex;
     justify-content:space-between;
@@ -179,8 +179,8 @@
 
 .social-links a{
 
-    width:60px;
-    height:60px;
+    width:40px;
+    height:40px;
 
     border-radius:15px;
 

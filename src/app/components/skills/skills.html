@@ -11,7 +11,11 @@
   <div
     class="page"
     #pageElement
+    tabindex="0"
+    role="button"
+    [attr.aria-label]="'Page ' + (i + 1)"
     (click)="flipPage(i)"
+    (keydown)="onPageKeydown($event, i)"
     [style.zIndex]="page.zIndex"
     [style.transform]="page.transform">
 
@@ -35,15 +39,22 @@
         </div>
 
         <div class="role">
-           Developer full stack
+          Developer full stack
         </div>
 
         <div class="desc">
           Passionate computer science student
-         building modern web applications
-         with clean design and innovative
-         software development solutions.
+          building modern web applications
+          with clean design and innovative
+          software development solutions.
         </div>
+
+        <button
+          class="btn"
+          type="button"
+          (click)="flipToPage(2, $event)">
+          📖 Click to open
+        </button>
 
       </div>
 
@@ -56,7 +67,6 @@
         <h2>Skills</h2>
 
         <div class="skills">
-
           <div class="skill">HTML5</div>
           <div class="skill">CSS3</div>
           <div class="skill">JavaScript</div>
@@ -65,7 +75,6 @@
           <div class="skill">Python</div>
           <div class="skill">Git</div>
           <div class="skill">SQL</div>
-
         </div>
 
       </div>
@@ -74,55 +83,69 @@
 
       @case (2) {
 
-      <div class="content"  >
+     <div class="content">
 
-        <h2>Projects</h2>
+     <h2>Projects</h2>
 
-        <div class="projects" id="projet1">
+     <div class="projects">
 
-          <div class="card">
-            Projet1
-          </div>
+     <div class="card" (click)="goToProject('projet1', $event)">
+      Projet1
+     </div>
 
-          <div class="card" id="projet2">
-            projet2
-          </div>
+     <div class="card" (click)="goToProject('projet2', $event)">
+      projet2
+     </div>
 
-          <div class="card" id="projet3" >
-            projet3
-          </div>
+     <div class="card" (click)="goToProject('projet3', $event)">
+      projet3
+     </div>
+     <div class="card" (click)="goToProject('projet4', $event)">
+      projet4
+     </div>
 
-        </div>
+     </div>
 
-      </div>
+     </div>
 
-      }
+}
 
-      @case (3) {
+     @case (3) {
 
-      <div class="content">
+<div class="content">
 
-        <h2>Contact</h2>
+  <h2>Contact</h2>
 
-        <p class="desc">
-          Available for freelance work,
-          creative collaborations.
-        </p>
+  <p class="desc">
+    Available for freelance work,
+    creative collaborations.
+  </p>
 
-        <button class="btn">
-          Hire Me
-        </button>
+  <button class="btn" type="button" (click)="toggleContact($event)">
+    {{ showContactInfo ? 'Masquer' : 'Hire Me' }}
+  </button>
 
-      </div>
+  @if (showContactInfo) {
+  <div class="contact-info" (click)="$event.stopPropagation()">
 
-      }
+    <a [href]="'mailto:' + contactInfo.email" class="contact-item">
+      📧 {{ contactInfo.email }}
+    </a>
 
+    <a [href]="'tel:' + contactInfo.phone" class="contact-item">
+      📱 {{ contactInfo.phone }}
+    </a>
+  </div>
+  }
+
+</div>
+
+}
       }
 
     </div>
 
     <!-- BACK -->
-
     <div class="back" [class.final]="i === 3">
 
       @switch (i) {
@@ -130,18 +153,13 @@
       @case (0) {
 
       <div class="content">
-
         <h2>About Me</h2>
-
         <p class="desc" style="color:#334155">
-
           I am flexible and available to
-          communicate across different time zones,and
-           Technology enthusiast with
-           a strong passion for software development.
-
+          communicate across different time zones, and
+          Technology enthusiast with
+          a strong passion for software development.
         </p>
-
       </div>
 
       }
@@ -149,17 +167,13 @@
       @case (1) {
 
       <div class="content">
-
         <h2>Experience</h2>
-
         <p class="desc" style="color:#334155">
-
           Developed academic projects
           using Java, Spring Boot,
           Angular and SQL through
           practical learning experiences.
         </p>
-
       </div>
 
       }
@@ -167,18 +181,13 @@
       @case (2) {
 
       <div class="content">
-
         <h2>Achievements</h2>
-
         <p class="desc" style="color:#334155">
-
           Successfully completed
           university projects while
           improving programming
           and software development skills.
-
         </p>
-
       </div>
 
       }
@@ -186,16 +195,11 @@
       @case (3) {
 
       <div class="content">
-
         <h2>Thank You</h2>
-
         <p class="desc">
-
           Thanks for viewing this
           flip-book portfolio.
-
         </p>
-
       </div>
 
       }

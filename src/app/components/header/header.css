@@ -4,26 +4,16 @@
     box-sizing:border-box;
     font-family:Arial,sans-serif;
 }
-
-body{
-    min-height:100vh;
-    display:flex;
-    justify-content:center;
-    align-items:flex-start;
-    padding-top:120px;
-    background:#111827;
-}
-
 .nav{
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 20px;
+    gap: 15px;
 
     width: fit-content;
-    margin: 40px auto;
+    margin: 40px auto 20px auto;
 
-    padding: 20px 30px;
+    padding: 5px 20px;
 
     background: #171d2e;
 
@@ -36,8 +26,8 @@ body{
 
 .nav a{
     position:relative;
-    width:70px;
-    height:70px;
+    width:60px;
+    height:60px;
     border-radius:50px;
     background:#1f2937;
     text-decoration:none;
@@ -50,7 +40,7 @@ body{
 }
 
 .nav a:hover{
-    width:180px;
+    width:150px;
 }
 
 /* Icon */
@@ -59,13 +49,13 @@ body{
     position:absolute;
     left:50%;
     transform:translateX(-50%);
-    font-size:28px;
+    font-size:20px;
     transition:.5s;
     z-index:2;
 }
 
 .nav a:hover .icon{
-    left:25px;
+    left:20px;
     transform:none;
 }
 
@@ -78,7 +68,7 @@ body{
     transform:translateX(20px);
     transition:.4s;
     transition-delay:.2s;
-    font-size:18px;
+    font-size:15px;
     letter-spacing:1px;
 }
 

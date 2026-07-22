@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 
 interface Project {
 
-  id: number;
+  id: string;
   title: string;
   description: string;
   image: string;
@@ -22,7 +22,7 @@ export class ProjectsComponent {
   projects: Project[] = [
 
     {
-      id: 1,
+      id: "projet1",
 
       title: ' Platform',
 
@@ -42,7 +42,7 @@ export class ProjectsComponent {
     },
 
     {
-      id: 2,
+      id: "projet2",
 
       title: ' Management Platform',
 
@@ -63,7 +63,7 @@ export class ProjectsComponent {
     },
 
     {
-      id: 3,
+      id: "projet3",
 
       title: 'Personal Portfolio',
 
@@ -83,7 +83,7 @@ export class ProjectsComponent {
     },
 
     {
-      id: 4,
+      id: "projet4",
 
       title: 'Student Management System',
 
